@@ -16,6 +16,10 @@ A mod that allows you to adjust camera to make cinematic video.
 ## Prerequisite
 - [`RTS Camera`](https://www.nexusmods.com/mountandblade2bannerlord/mods/355).
 
+This branch targets Bannerlord v1.4.8 and the released [RTS Camera v5.4.20](https://github.com/lzh-mb-mod/RTSCamera/releases/tag/release-v5.4.20-for-bannerlord-v1.4.8). Its MissionLibrary revision matches that release.
+
+Use `v1.3.15` for Bannerlord v1.3.15, `v1.4.x` for v1.4.8, and `v1.5.7` (also `master` and `beta`) for v1.5.7.
+
 ## How to install
 1. Please download and install the prerequisite mod [`RTS Camera`](https://www.nexusmods.com/mountandblade2bannerlord/mods/355) first.
 

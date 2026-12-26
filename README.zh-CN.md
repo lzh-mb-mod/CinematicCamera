@@ -16,6 +16,10 @@
 ## 前置要求
 - [`RTS Camera`](https://www.nexusmods.com/mountandblade2bannerlord/mods/355)
 
+本分支适配游戏 v1.4.8 和已发布的 [RTS Camera v5.4.20](https://github.com/lzh-mb-mod/RTSCamera/releases/tag/release-v5.4.20-for-bannerlord-v1.4.8)，MissionLibrary 固定为该发布版使用的提交。
+
+游戏 v1.3.15 使用 `v1.3.15` 分支，v1.4.8 使用 `v1.4.x` 分支，v1.5.7 使用 `v1.5.7` 分支（`master` 和 `beta` 也同步至此版本）。
+
 ## 如何安装
 1. 请先下载安装前置mod[`RTS Camera`](https://www.nexusmods.com/mountandblade2bannerlord/mods/355)。
 
