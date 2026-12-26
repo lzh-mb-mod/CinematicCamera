@@ -1,5 +1,14 @@
 # Changelog
 
+## [v2.1.1] - Unreleased
+### Changed
+- Support Bannerlord v1.3.15 with the released RTS Camera v5.3.42 and its MissionLibrary revision.
+- Enable the optional order UI in HideoutAmbush missions.
+
+### Fixed
+- Register cinematic camera hotkeys with the released MissionLibrary API.
+- Build version branches with their configured Steam branch.
+
 ## [v2.0.2] - 2025-09-07
 ## Added
 - Add camera speed preset hotkey.

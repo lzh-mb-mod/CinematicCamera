@@ -3,9 +3,7 @@ using CinematicCamera.src.AgentBehaviors;
 using MissionLibrary.Event;
 using MissionSharedLibrary.Utilities;
 using SandBox;
-using SandBox.Conversation;
 using SandBox.Missions.AgentBehaviors;
-using System;
 using System.Collections.Generic;
 using TaleWorlds.Core;
 using TaleWorlds.Library;
@@ -27,6 +25,7 @@ namespace CinematicCamera
             "Alley",
             "Ambush",
             "Camp",
+            "HideoutAmbush"
         };
 
         public static bool ShouldAddOrderUI(string missionName)

@@ -6,10 +6,10 @@ name: Build
 on:
   # Triggers the workflow on push or pull request events but only for the master branch
   push:
-    branches: [ master, beta, test-workflow ]
+    branches: [ master, beta, v1.3.15, v1.4.x, v1.5.7, test-workflow ]
     tags: [ release-v*, release-b*, release-e*]
   pull_request:
-    branches: [ master, beta ]
+    branches: [ master, beta, v1.3.15, v1.4.x, v1.5.7 ]
     # will be triggered when undrafting or requesting review
     types: [review_requested, ready_for_review]
 
@@ -100,10 +100,10 @@ jobs:
           pathTarget: depotdownloader
 
       - name: Download Bannerlord binaries 1
-        run: depotdownloader/DepotDownloader.exe -app 261550 -depot 261551 -branch ${{steps.dotenv.outputs.game_version}} -username ${{secrets.STEAM_LOGIN}} -password ${{secrets.STEAM_PASSWORD}} -filelist ./.github/resources/FileFilters.regexp -dir bannerlord;
+        run: depotdownloader/DepotDownloader.exe -app 261550 -depot 261551 -branch ${{steps.dotenv.outputs.game_branch}} -username ${{secrets.STEAM_LOGIN}} -password ${{secrets.STEAM_PASSWORD}} -filelist ./.github/resources/FileFilters.regexp -dir bannerlord;
 
       - name: Download Bannerlord binaries 2
-        run: depotdownloader/DepotDownloader.exe -app 261550 -depot 261552 -branch ${{steps.dotenv.outputs.game_version}} -username ${{secrets.STEAM_LOGIN}} -password ${{secrets.STEAM_PASSWORD}} -filelist ./.github/resources/FileFilters.regexp -dir bannerlord;
+        run: depotdownloader/DepotDownloader.exe -app 261550 -depot 261552 -branch ${{steps.dotenv.outputs.game_branch}} -username ${{secrets.STEAM_LOGIN}} -password ${{secrets.STEAM_PASSWORD}} -filelist ./.github/resources/FileFilters.regexp -dir bannerlord;
 
       - name: Build Cinematic Camera
         run: >-
