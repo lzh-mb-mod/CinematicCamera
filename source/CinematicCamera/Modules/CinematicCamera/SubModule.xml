@@ -2,16 +2,16 @@
 <Module>
   <Name value="Cinematic Camera"/>
   <Id value="CinematicCamera"/>
-  <Version value="v2.2.1"/>
+  <Version value="v2.3.0"/>
   <SingleplayerModule value="true"/>
   <MultiplayerModule value="false"/>
   <DependedModules>
-    <DependedModule Id="Native" DependentVersion="v1.4.8" />
-    <DependedModule Id="SandBoxCore" DependentVersion="v1.4.8" />
-    <DependedModule Id="Sandbox" DependentVersion="v1.4.8" />
-    <DependedModule Id="CustomBattle" DependentVersion="v1.4.8"/>
-    <DependedModule Id="StoryMode" DependentVersion="v1.4.8" />
-    <DependedModule Id="RTSCamera" DependentVersion="v5.4.20" />
+    <DependedModule Id="Native" DependentVersion="v1.5.7" />
+    <DependedModule Id="SandBoxCore" DependentVersion="v1.5.7" />
+    <DependedModule Id="Sandbox" DependentVersion="v1.5.7" />
+    <DependedModule Id="CustomBattle" DependentVersion="v1.5.7"/>
+    <DependedModule Id="StoryMode" DependentVersion="v1.5.7" />
+    <DependedModule Id="RTSCamera" DependentVersion="v5.5.5" />
   </DependedModules>
   <SubModules>
     <SubModule>

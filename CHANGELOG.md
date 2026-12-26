@@ -1,5 +1,10 @@
 # Changelog
 
+## [v2.3.0] - Unreleased
+### Changed
+- Support Bannerlord v1.5.7 with the released RTS Camera v5.5.5 and its MissionLibrary revision.
+- Use the renamed stealth guard actions in Bannerlord v1.5.7.
+
 ## [v2.2.1] - Unreleased
 ### Changed
 - Support Bannerlord v1.4.8 with the released RTS Camera v5.4.20 and its MissionLibrary revision.
